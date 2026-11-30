@@ -16,15 +16,15 @@ that simple doesn't mean easy; it means less complex.
 
 #### 👷 What I'm currently working on
 
-- [imdhemy/google-play-billing](https://github.com/imdhemy/google-play-billing) - Google Play billing (2 days ago)
-- [openkairos/kairos](https://github.com/openkairos/kairos) - A customer data engine that unifies events, identities, and insights into one smart platform. (2 weeks ago)
-- [openkairos/aletheia](https://github.com/openkairos/aletheia) - A visual interface for Kairos that reveals customer insights through clean analytics and intuitive dashboards. (3 weeks ago)
+- [imdhemy/imdhemy.github.io](https://github.com/imdhemy/imdhemy.github.io) - Personal Blog (1 day ago)
+- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) -  (1 day ago)
+- [imdhemy/google-play-billing](https://github.com/imdhemy/google-play-billing) - Google Play billing (3 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([3.10.1](https://github.com/opensearch-project/OpenSearch/releases/tag/3.10.1), 5 days ago) - 🔎 Open source distributed and RESTful search engine.
+- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) ([1.9.1](https://github.com/imdhemy/imdhemy-jekyll-theme/releases/tag/1.9.1), 1 day ago) - 
+- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([3.10.1](https://github.com/opensearch-project/OpenSearch/releases/tag/3.10.1), 6 days ago) - 🔎 Open source distributed and RESTful search engine.
 - [openkairos/kairos](https://github.com/openkairos/kairos) ([0.0.5](https://github.com/openkairos/kairos/releases/tag/0.0.5), 2 weeks ago) - A customer data engine that unifies events, identities, and insights into one smart platform.
-- [imdhemy/google-play-billing](https://github.com/imdhemy/google-play-billing) ([1.15.0](https://github.com/imdhemy/google-play-billing/releases/tag/1.15.0), 1 month ago) - Google Play billing
 
 #### 📜 Recent blog posts
 
