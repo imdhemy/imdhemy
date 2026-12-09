@@ -16,13 +16,13 @@ that simple doesn't mean easy; it means less complex.
 
 #### 👷 What I'm currently working on
 
-- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (2 days ago)
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (3 days ago)
+- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (3 days ago)
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (4 days ago)
 - [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) -  (1 week ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.5.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.5.0), 3 days ago) - Composable AI skills for pragmatic engineering.
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.5.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.5.0), 4 days ago) - Composable AI skills for pragmatic engineering.
 - [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) ([1.9.1](https://github.com/imdhemy/imdhemy-jekyll-theme/releases/tag/1.9.1), 1 week ago) - 
 - [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([3.10.1](https://github.com/opensearch-project/OpenSearch/releases/tag/3.10.1), 2 weeks ago) - 🔎 Open source distributed and RESTful search engine.
 
