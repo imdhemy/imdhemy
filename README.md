@@ -16,15 +16,15 @@ that simple doesn't mean easy; it means less complex.
 
 #### 👷 What I'm currently working on
 
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (1 day ago)
-- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (6 days ago)
-- [imdhemy/google-play-billing](https://github.com/imdhemy/google-play-billing) - Google Play billing (6 days ago)
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (2 days ago)
+- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) - PHP App store In-App Purchase implementaiton. (1 week ago)
+- [imdhemy/google-play-billing](https://github.com/imdhemy/google-play-billing) - Google Play billing (1 week ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.6.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.6.0), 1 day ago) - Composable AI skills for pragmatic engineering.
-- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([2.19.9](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9), 2 days ago) - 🔎 Open source distributed and RESTful search engine.
-- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) ([1.12.0](https://github.com/imdhemy/appstore-iap/releases/tag/1.12.0), 6 days ago) - PHP App store In-App Purchase implementaiton.
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.6.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.6.0), 2 days ago) - Composable AI skills for pragmatic engineering.
+- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([2.19.9](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9), 3 days ago) - 🔎 Open source distributed and RESTful search engine.
+- [imdhemy/appstore-iap](https://github.com/imdhemy/appstore-iap) ([1.12.0](https://github.com/imdhemy/appstore-iap/releases/tag/1.12.0), 1 week ago) - PHP App store In-App Purchase implementaiton.
 
 #### 📜 Recent blog posts
 
