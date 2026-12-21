@@ -16,15 +16,15 @@ that simple doesn't mean easy; it means less complex.
 
 #### 👷 What I'm currently working on
 
-- [imdhemy/imdhemy.github.io](https://github.com/imdhemy/imdhemy.github.io) - Personal Blog (1 day ago)
 - [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) -  (1 day ago)
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (3 days ago)
+- [imdhemy/imdhemy.github.io](https://github.com/imdhemy/imdhemy.github.io) - Personal Blog (2 days ago)
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (4 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) ([1.10.0](https://github.com/imdhemy/imdhemy-jekyll-theme/releases/tag/1.10.0), 1 day ago) - 
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.6.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.6.0), 3 days ago) - Composable AI skills for pragmatic engineering.
-- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([2.19.9](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9), 4 days ago) - 🔎 Open source distributed and RESTful search engine.
+- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) ([1.10.0](https://github.com/imdhemy/imdhemy-jekyll-theme/releases/tag/1.10.0), 2 days ago) - 
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.6.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.6.0), 4 days ago) - Composable AI skills for pragmatic engineering.
+- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([2.19.9](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9), 5 days ago) - 🔎 Open source distributed and RESTful search engine.
 
 #### 📜 Recent blog posts
 
