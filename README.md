@@ -16,15 +16,15 @@ that simple doesn't mean easy; it means less complex.
 
 #### 👷 What I'm currently working on
 
-- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) -  (2 days ago)
-- [imdhemy/imdhemy.github.io](https://github.com/imdhemy/imdhemy.github.io) - Personal Blog (3 days ago)
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (5 days ago)
+- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) -  (3 days ago)
+- [imdhemy/imdhemy.github.io](https://github.com/imdhemy/imdhemy.github.io) - Personal Blog (4 days ago)
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) - Composable AI skills for pragmatic engineering. (6 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) ([1.10.0](https://github.com/imdhemy/imdhemy-jekyll-theme/releases/tag/1.10.0), 3 days ago) - 
-- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.6.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.6.0), 5 days ago) - Composable AI skills for pragmatic engineering.
-- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([2.19.9](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9), 6 days ago) - 🔎 Open source distributed and RESTful search engine.
+- [imdhemy/imdhemy-jekyll-theme](https://github.com/imdhemy/imdhemy-jekyll-theme) ([1.10.0](https://github.com/imdhemy/imdhemy-jekyll-theme/releases/tag/1.10.0), 4 days ago) - 
+- [imdhemy/ai-factory](https://github.com/imdhemy/ai-factory) ([v0.6.0](https://github.com/imdhemy/ai-factory/releases/tag/v0.6.0), 6 days ago) - Composable AI skills for pragmatic engineering.
+- [opensearch-project/OpenSearch](https://github.com/opensearch-project/OpenSearch) ([2.19.9](https://github.com/opensearch-project/OpenSearch/releases/tag/2.19.9), 1 week ago) - 🔎 Open source distributed and RESTful search engine.
 
 #### 📜 Recent blog posts
 
